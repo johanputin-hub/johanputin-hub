@@ -25,7 +25,7 @@
 ```bash
 $ whoami
 
-Name      : Johan - Jr
+Name      : Johan - Putin - Mktn
 Role      : Aspiring Developer
 Learning  : C Programming
 Exploring : Linux
