@@ -39,14 +39,25 @@ game development and building useful projects.
 
 | Technology | Focus |
 |:---|:---|
-| C | Programming fundamentals |
+| C | Programming |
 | Pawn | SA-MP / open.mp scripting |
 | MySQL | Database management |
 | Linux | Operating systems |
 | Git | Version control |
 
+
 ## 03 / CURRENT PROJECT
 
+### TCP SOCKET PROGRAMMING
+
+Exploring network programming and client-server communication using TCP sockets.
+
+- Understanding TCP connections
+- Learning client-server architecture
+- Socket programming fundamentals
+- Sending and receiving data
+- Exploring network communication in C
+  
 ### INTERNATIONAL ROLEPLAY
 
 SA-MP / open.mp Roleplay Gamemode
@@ -56,6 +67,7 @@ SA-MP / open.mp Roleplay Gamemode
 - Faction management
 - Database integration
 - Pawn scripting
+- Modern sc
 
 ## 04 / GITHUB ACTIVITY
 
