@@ -93,7 +93,7 @@ SA-MP / open.mp Roleplay Gamemode
 
 ### DREAM. CODE. ACHIEVE.
 
-`Johan - Jr` | Always learning.
+`Johan - Putin` | Always learning.
 
 </div>
-# portfolio
+
