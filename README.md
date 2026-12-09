@@ -57,9 +57,9 @@ SA-MP / open.mp Roleplay Gamemode
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=00C896&icon_color=00C896)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=johanputin-hub&show_icons=true&theme=transparent&hide_border=true&title_color=00C896&icon_color=00C896)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=00C896)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=johanputin-hub&layout=compact&theme=transparent&hide_border=true&title_color=00C896)
 
 </div>
 
