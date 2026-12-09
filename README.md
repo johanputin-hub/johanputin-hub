@@ -67,25 +67,6 @@ SA-MP / open.mp Roleplay Gamemode
 - Database integration
 - Pawn scripting
 - Modern sc
-
-## 04 / GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=johanputin-hub&show_icons=true&theme=tokyonight" width="100%">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=johanputin-hub&layout=compact&theme=tokyonight">
-
-</div>
-
-## 05 / CURRENT OBJECTIVES
-
-- [ ] Improve C programming
-- [ ] Understand Linux deeply
-- [ ] Master Pawn scripting
-- [ ] Build better open.mp systems
-- [ ] Develop independent projects
-
 ---
 
 <div align="center">
