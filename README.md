@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Johan - Putin">
+  <img src="./banner.gif" width="100%" alt="Johan - Putin">
 </div>
-<br>
 
 <div align="center">
 
